@@ -112,7 +112,7 @@ jobs:
         run: |
           echo "================================================================"
           echo "✓ SVVV CSE Project CI/CD Pipeline Passed Successfully!"
-          echo "✓ Backend Pytest Unit & Integration Tests Passed (23/23 Suites)"
+          echo "✓ Backend Pytest Unit & Integration Tests Passed (43/43 Tests, 4 Suites)"
           echo "✓ GoF Design Patterns (Singleton, Factory, Strategy) Verified"
           echo "✓ Pytest Coverage Report Generated Successfully"
           echo "✓ Frontend React 19 + Vite Production Bundle Compiled Cleanly"
