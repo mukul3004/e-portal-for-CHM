@@ -4,6 +4,17 @@
 [![PyTest Status](https://img.shields.io/badge/PyTest-43%20Passed-brightgreen)](https://github.com/mukul3004/e-portal-for-CHM)
 [![Vite Build](https://img.shields.io/badge/Vite%208.3-Compiled%20Clean-blue)](https://github.com/mukul3004/e-portal-for-CHM)
 [![Git Branching](https://img.shields.io/badge/Git%20Workflow-Main%20%7C%20Develop%20%7C%20Feature-orange)](https://github.com/mukul3004/e-portal-for-CHM)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688?logo=fastapi&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2.0-D71F00?logo=sqlalchemy&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-3-003B57?logo=sqlite&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-Multi--Party-333333?logo=webrtc&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-Reverse%20Proxy-009639?logo=nginx&logoColor=white)
+![JWT](https://img.shields.io/badge/Auth-JWT%20%7C%20bcrypt-000000?logo=jsonwebtokens&logoColor=white)
 
 > **Specialized Judicial Workflow Platform under Order XV-A of the Code of Civil Procedure (CPC) & Commercial Courts Act, 2015**
 
@@ -99,11 +110,13 @@ Traditional commercial litigation in India is often plagued by procedural delays
 
 | Layer | Technology |
 |---|---|
-| **Frontend** | React 19, Vite, Lucide Icons, Custom Judicial Dark/Light Theme |
-| **Backend** | FastAPI (Python 3.13), Uvicorn, Pydantic v2 |
-| **Database** | SQLite 3 with SQLAlchemy 2.0 ORM |
-| **Security** | JWT (HS256) Role-Based Access Control, SHA-256 Evidence Hashing |
-| **Testing** | Pytest, FastAPI TestClient, Starlette |
+| **Frontend** | React 19, Vite 8.3, Lucide Icons, `qrcode`, Custom Judicial Dark/Light Theme |
+| **Backend** | FastAPI (Python 3.11+ / 3.13), Uvicorn, Pydantic v2 |
+| **Real-Time** | WebRTC (multi-party audio/video courtroom & screen sharing) |
+| **Database & ORM** | SQLite 3 (MySQL-ready via PyMySQL), SQLAlchemy 2.0 ORM |
+| **Security & Auth** | JWT (`PyJWT`, HS256) RBAC, `bcrypt` (`passlib`), `cryptography`, SHA-256 sealing |
+| **DevOps & CI/CD** | Docker, Docker Compose, Nginx reverse proxy, GitHub Actions, Flake8, Render blueprint |
+| **Testing** | PyTest (`pytest-cov`), FastAPI TestClient, Starlette (`oxlint` on frontend) |
 
 ---
 
