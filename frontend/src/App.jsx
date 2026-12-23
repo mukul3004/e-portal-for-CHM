@@ -3039,7 +3039,7 @@ cryptographically verifiable in the Judicial Immutable Vault.
                 {tr('Order XV-A CPC')}
               </span>
               <span className="mphc-univ-tag" style={{ fontSize: '0.7rem', color: '#71717a', whiteSpace: 'nowrap', fontWeight: 600 }}>
-                {tr('SVVV')}
+                {tr('SVVV (MP-14)')}
               </span>
             </div>
           </div>
@@ -8161,7 +8161,7 @@ cryptographically verifiable in the Judicial Immutable Vault.
             <ul>
               <li><strong>{tr('Bench Registry:')}</strong> {lang === 'HI' ? 'रजिस्ट्रार (न्यायिक-II), उच्च न्यायालय इन्दौर' : 'Registrar (Judicial-II), High Court Indore'}</li>
               <li><strong>{tr('Academic Project:')}</strong> Shri Vaishnav Vidyapeeth Vishwavidyalaya (SVVV)</li>
-              <li><strong>{tr('Course Code:')}</strong> BTCS706N</li>
+              <li><strong>{tr('Project Identifier:')}</strong> {tr('SVVV Major Project (MP-14)')}</li>
               <li><strong>{tr('Architecture:')}</strong> FastAPI 0.110 Async Core & React 19 Engine</li>
             </ul>
           </div>

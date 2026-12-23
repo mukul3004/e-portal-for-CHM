@@ -2,7 +2,7 @@
 =============================================================================
 ROUTER: GoF DESIGN PATTERNS DEMONSTRATION & CATALOG
 Project: Case Management Hearing e-Portal (Order XV-A CPC)
-Course: SVVV B.Tech CSE Semester-VII Major Project (BTCS706N)
+Course: SVVV B.Tech CSE Semester-VII Major Project (BTCS706N) - Team MP-14
 =============================================================================
 Provides interactive endpoints for academic evaluation of Gang of Four (GoF)
 design patterns implemented in the platform:
@@ -76,6 +76,7 @@ def get_patterns_catalog() -> Dict[str, Any]:
     return {
         "project": "Case Management Hearing e-Portal (Order XV-A CPC)",
         "academic_framework": "SVVV B.Tech CSE Semester-VII (BTCS706N)",
+        "team_id": "SVVV-CSE-2026-MP-14",
         "evaluation_weightage": "25% (50 Marks) - OOP & Design Patterns",
         "patterns_implemented": [
             {

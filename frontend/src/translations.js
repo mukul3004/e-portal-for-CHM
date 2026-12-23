@@ -59,8 +59,8 @@ export const translations = {
   "Gwalior Bench": "ग्वालियर खंडपीठ",
   "Order XV-A CPC Portal": "आदेश XV-A सीपीसी पोर्टल",
   "Order XV-A CPC": "आदेश XV-A सीपीसी",
-  "Course Code:": "पाठ्यक्रम कोड:",
-  "SVVV": "एसवीवीवी",
+  "SVVV Major Project (MP-14)": "एसवीवीवी मुख्य परियोजना (MP-14)",
+  "SVVV (MP-14)": "एसवीवीवी (MP-14)",
 
   // Personal Block (Header Profile)
   "Hon'ble Presiding Judge": "माननीय पीठासीन न्यायाधीश",

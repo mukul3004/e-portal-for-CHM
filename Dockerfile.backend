@@ -1,7 +1,7 @@
 # =========================================================================
 # DOCKERFILE - BACKEND API (FASTAPI & PYTHON 3.11)
 # Project: Case Management Hearing e-Portal (Order XV-A CPC)
-# SVVV B.Tech CSE Semester-VII Major Project (BTCS706N)
+# SVVV B.Tech CSE Semester-VII Major Project (BTCS706N) - Team MP-14
 # =========================================================================
 
 FROM python:3.11-slim as base

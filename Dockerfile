@@ -1,7 +1,7 @@
 # =========================================================================
 # ALL-IN-ONE PRODUCTION DOCKERFILE
 # Project: Case Management Hearing e-Portal (Order XV-A CPC)
-# SVVV B.Tech CSE Semester-VII Major Project (BTCS706N)
+# SVVV B.Tech CSE Semester-VII Major Project (BTCS706N) - Team MP-14
 #
 # Enables 1-Container Deployment on Docker, AWS ECS, Google Cloud Run,
 # Render, Railway, or local development environments.

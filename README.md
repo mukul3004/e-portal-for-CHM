@@ -19,7 +19,7 @@
 > **Specialized Judicial Workflow Platform under Order XV-A of the Code of Civil Procedure (CPC) & Commercial Courts Act, 2015**
 
 **Department of Computer Science & Engineering, SVIIT, SVVV, Indore**  
-**Course:** Major Project (2025–2026) | **Course Code:** `BTCS706N`  
+**Course:** Major Project (2025–2026) | **Course Code:** `BTCS706N` | **Team ID:** `SVVV-CSE-2026-MP-14`  
 **Project Guide:** Prof. Shweta Pandey  
 
 **Team Members:**

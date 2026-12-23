@@ -29,6 +29,7 @@ os.makedirs(os.path.join(WORKSPACE_DIR, "reports"), exist_ok=True)
 MD_CONTENT = """# Weekly Progress Report Template
 
 **Project Title:** Development of e-Portal for Facilitating Case Management Hearing of Various Types of Cases (Order XV-A CPC)  
+**Team ID:** SVVV-CSE-2026-MP-14  
 **Date:** September 11, 2026 – September 18, 2026  
 
 ### 1. Executive Summary
@@ -157,6 +158,7 @@ def add_sub_bullet_item(label, value):
 add_title("Weekly Progress Report Template")
 
 add_meta_line("Project Title:", "Development of e-Portal for Facilitating Case Management Hearing of Various Types of Cases (Order XV-A CPC)")
+add_meta_line("Team ID:", "SVVV-CSE-2026-MP-14")
 add_meta_line("Date:", "September 11, 2026 – September 18, 2026")
 
 add_section_header("1. Executive Summary")
@@ -313,6 +315,7 @@ HTML_CONTENT = """<!DOCTYPE html>
 
 <div class="meta-group">
   <div class="meta-line"><span class="meta-label">Project Title:</span> Development of e-Portal for Facilitating Case Management Hearing of Various Types of Cases (Order XV-A CPC)</div>
+  <div class="meta-line"><span class="meta-label">Team ID:</span> SVVV-CSE-2026-MP-14</div>
   <div class="meta-line"><span class="meta-label">Date:</span> September 11, 2026 – September 18, 2026</div>
 </div>
 

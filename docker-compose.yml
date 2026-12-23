@@ -1,7 +1,7 @@
 # =========================================================================
 # DOCKER COMPOSE ORCHESTRATION SPECIFICATION
 # Project: Case Management Hearing e-Portal (Order XV-A CPC)
-# SVVV B.Tech CSE Semester-VII Major Project (BTCS706N)
+# SVVV B.Tech CSE Semester-VII Major Project (BTCS706N) - Team MP-14
 #
 # USAGE:
 #   docker compose up --build -d   (Start in background)
@@ -20,7 +20,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile.backend
-    image: cmh-eportal/cmh-backend:latest
+    image: svvv-mp14/cmh-backend:latest
     container_name: cmh_backend_api
     restart: unless-stopped
     ports:
@@ -51,7 +51,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile.frontend
-    image: cmh-eportal/cmh-frontend:latest
+    image: svvv-mp14/cmh-frontend:latest
     container_name: cmh_frontend_portal
     restart: unless-stopped
     ports:

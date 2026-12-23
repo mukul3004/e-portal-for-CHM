@@ -2,7 +2,7 @@
 """
 SVVV B.Tech CSE Semester-VII Major Project (BTCS706N)
 UML Architecture Dossier - Print-Perfect A4 PDF Generator
-Guide: Prof. Shweta Pandey
+Team ID: SVVV-CSE-2026-MP-14 | Guide: Prof. Shweta Pandey
 """
 
 import os
@@ -86,6 +86,7 @@ def create_cover_page():
 
     items = [
         ("ACADEMIC SESSION:", "2026 – 2027 (Semester VII B.Tech CSE)"),
+        ("TEAM IDENTIFIER:", "SVVV-CSE-2026-MP-14"),
         ("PROJECT GUIDE:", "Prof. Shweta Pandey"),
         ("EVALUATION SCOPE:", "UML Structural & Behavioral Views (30% Rubric Weightage)"),
         ("DELIVERABLES:", "Activity, Sequence, Class, Component, Deployment, Package, Object"),
@@ -103,7 +104,7 @@ def create_cover_page():
     font_team_h = get_font(30, bold=True)
     font_team = get_font(26, bold=False)
 
-    draw.text((A4_WIDTH // 2, y), "DEVELOPMENT TEAM MEMBERS", fill=(30, 58, 138), font=font_team_h, anchor="mm")
+    draw.text((A4_WIDTH // 2, y), "DEVELOPMENT TEAM MEMBERS (MP-14)", fill=(30, 58, 138), font=font_team_h, anchor="mm")
     y += 50
     team_members = [
         "Mukul Bhamgare (23100BTCSAII14297) - Lead Architect / Backend & Scheduling Engine",
@@ -192,7 +193,7 @@ def create_diagram_page(num, title, subtitle, image_path, highlights, page_num, 
     draw.line([margin_x, footer_y - 15, A4_WIDTH - margin_x, footer_y - 15], fill=(226, 232, 240), width=2)
 
     font_footer = get_font(20, bold=False)
-    draw.text((margin_x, footer_y), "Project Guide: Prof. Shweta Pandey", fill=(100, 116, 139), font=font_footer)
+    draw.text((margin_x, footer_y), "Team ID: SVVV-CSE-2026-MP-14 • Project Guide: Prof. Shweta Pandey", fill=(100, 116, 139), font=font_footer)
     
     font_page = get_font(20, bold=True)
     draw.text((A4_WIDTH - margin_x, footer_y), f"Page {page_num} of {total_pages}", fill=(15, 23, 42), font=font_page, anchor="ra")

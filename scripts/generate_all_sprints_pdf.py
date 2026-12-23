@@ -70,7 +70,7 @@ class UniversityReportCanvas(canvas.Canvas):
         self.line(48, 48, A4[0] - 48, 48)
         self.setFont("Helvetica", 7.5)
         self.setFillColor(colors.HexColor("#64748b"))
-        self.drawString(48, 38, "Guide: Prof. Shweta Pandey")
+        self.drawString(48, 38, "Team ID: SVVV-CSE-2026-MP-14 • Guide: Prof. Shweta Pandey")
         page_str = f"Page {self._pageNumber} of {page_count}"
         self.drawRightString(A4[0] - 48, 38, page_str)
         self.restoreState()
@@ -201,7 +201,7 @@ def build_pdf():
         # Sprint Header Table Banner
         header_table_data = [
             [Paragraph(f"<b>WEEKLY PROGRESS REPORT — {r['sprint_title'].upper()}</b>", sprint_banner)],
-            [Paragraph(f"<font size=7.5><b>Dates:</b> {r['dates']} &nbsp;&nbsp;|&nbsp;&nbsp; <b>Guide:</b> Prof. Shweta Pandey &nbsp;&nbsp;|&nbsp;&nbsp; <b>Status:</b> <b>{r['status']}</b></font>", ParagraphStyle("SubBanner", alignment=TA_CENTER, fontName="Helvetica", textColor=colors.HexColor("#ffffff")))]
+            [Paragraph(f"<font size=7.5><b>Dates:</b> {r['dates']} &nbsp;&nbsp;|&nbsp;&nbsp; <b>Team ID:</b> SVVV-CSE-2026-MP-14 &nbsp;&nbsp;|&nbsp;&nbsp; <b>Guide:</b> Prof. Shweta Pandey &nbsp;&nbsp;|&nbsp;&nbsp; <b>Status:</b> <b>{r['status']}</b></font>", ParagraphStyle("SubBanner", alignment=TA_CENTER, fontName="Helvetica", textColor=colors.HexColor("#ffffff")))]
         ]
         t_banner = Table(header_table_data, colWidths=[500])
         t_banner.setStyle(TableStyle([
