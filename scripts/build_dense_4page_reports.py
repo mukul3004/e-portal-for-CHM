@@ -1306,9 +1306,7 @@ def generate_html_dossier():
           <span class="meta-label">Project Title:</span>
           <span class="meta-val">Development of e-Portal for Facilitating Case Management Hearing of Various Types of Cases (Order XV-A CPC)</span>
         </div>
-        <div class="meta-row">
-          <span class="meta-label">Team ID:</span>
-          <span class="meta-val"><strong>SVVV-CSE-2026-MP-14</strong> &nbsp;&nbsp;|&nbsp;&nbsp; <strong>Date Range:</strong> {d_range}</span>
+        <div class="meta-row"><strong>Date Range:</strong> {d_range}</span>
         </div>
         <div class="meta-row">
           <span class="meta-label">Project Guide:</span>
@@ -1399,9 +1397,7 @@ def generate_html_dossier():
   <div class="page-sheet">
     <div>
       <div class="running-subhead">
-        <span>SVVV CSE Major Project • Week {wn:02d} Architectural & Procedural Specification</span>
-        <span>Team ID: SVVV-CSE-2026-MP-14</span>
-      </div>
+        <span>SVVV CSE Major Project • Week {wn:02d} Architectural & Procedural Specification</span>      </div>
 
       <div class="section-title">2.2 Deep-Dive Architectural & Procedural Specifications</div>
       <p style="font-size: 8.2pt; line-height: 1.28; color: #1e293b; margin-bottom: 5px;">
@@ -1462,9 +1458,7 @@ def generate_html_dossier():
   <div class="page-sheet">
     <div>
       <div class="running-subhead">
-        <span>SVVV CSE Major Project • Week {wn:02d} Technical Execution & DevOps Telemetry</span>
-        <span>Team ID: SVVV-CSE-2026-MP-14</span>
-      </div>
+        <span>SVVV CSE Major Project • Week {wn:02d} Technical Execution & DevOps Telemetry</span>      </div>
 
       <div class="section-title">3. Technical Execution (DevOps, Code Development & Git Activity)</div>
       
@@ -1526,9 +1520,7 @@ def generate_html_dossier():
   <div class="page-sheet">
     <div>
       <div class="running-subhead">
-        <span>SVVV CSE Major Project • Week {wn:02d} Testing, Bug Resolution & Statutory Sign-Off</span>
-        <span>Team ID: SVVV-CSE-2026-MP-14</span>
-      </div>
+        <span>SVVV CSE Major Project • Week {wn:02d} Testing, Bug Resolution & Statutory Sign-Off</span>      </div>
 
       <div class="section-title">4. Testing Summary & Quality Assurance Metrics</div>
       <ul class="bullet-list">
@@ -1656,7 +1648,6 @@ def generate_markdown_dossier():
 ### Standard 4-Page Institutional Format per Week (32 Pages Total)
 
 * **Project Title:** Development of e-Portal for Facilitating Case Management Hearing of Various Types of Cases (Order XV-A CPC)
-* **Team ID:** `SVVV-CSE-2026-MP-14`
 * **Project Guide:** Prof. Shweta Pandey, Department of CSE/IT, SVIIT, SVVV, Indore
 * **Team Members:**
   1. **Mukul Bhamgare** (`23100BTCSAII14297`) — *Lead Full-Stack Architect & Scheduling Lead*
@@ -1679,7 +1670,7 @@ def generate_markdown_dossier():
 ## Weekly Progress Report — Week {wn:02d} (Page 1 of 4)
 
 **Project Title:** Development of e-Portal for Facilitating Case Management Hearing of Various Types of Cases (Order XV-A CPC)  
-**Team ID:** `SVVV-CSE-2026-MP-14` &nbsp;&nbsp;|&nbsp;&nbsp; **Date Range:** {d_range}  
+**Date Range:** {d_range}  
 **Project Guide:** Prof. Shweta Pandey, Department of CSE/IT, SVIIT, SVVV, Indore  
 **Team Members & Individual Assignments:**
 """
@@ -1730,7 +1721,7 @@ def generate_markdown_dossier():
 <!-- ========================================================================= -->
 
 ## Weekly Progress Report — Week {wn:02d} (Page 2 of 4)
-*SVVV CSE Major Project • Week {wn:02d} Architectural & Procedural Specification | Team ID: SVVV-CSE-2026-MP-14*
+*SVVV CSE Major Project • Week {wn:02d} Architectural & Procedural Specification*
 
 ### 2.2 Deep-Dive Architectural & Procedural Specifications
 {w["section_2_2"]}
@@ -1764,7 +1755,7 @@ def generate_markdown_dossier():
 <!-- ========================================================================= -->
 
 ## Weekly Progress Report — Week {wn:02d} (Page 3 of 4)
-*SVVV CSE Major Project • Week {wn:02d} Technical Execution & DevOps Telemetry | Team ID: SVVV-CSE-2026-MP-14*
+*SVVV CSE Major Project • Week {wn:02d} Technical Execution & DevOps Telemetry*
 
 ### 3. Technical Execution (DevOps, Code Development & Git Activity)
 * **Backend Systems & REST API Implementation:** {w["devops_backend"]}
@@ -1795,7 +1786,7 @@ def generate_markdown_dossier():
 <!-- ========================================================================= -->
 
 ## Weekly Progress Report — Week {wn:02d} (Page 4 of 4)
-*SVVV CSE Major Project • Week {wn:02d} Testing, Bug Resolution & Statutory Sign-Off | Team ID: SVVV-CSE-2026-MP-14*
+*SVVV CSE Major Project • Week {wn:02d} Testing, Bug Resolution & Statutory Sign-Off*
 
 ### 4. Testing Summary & Quality Assurance Metrics
 * **Test Execution Framework:** {w["test_framework"]}
@@ -1954,7 +1945,7 @@ def add_running_subhead(doc, week_num, subhead_title):
     p2.alignment = WD_ALIGN_PARAGRAPH.RIGHT
     p2.paragraph_format.space_before = Pt(0)
     p2.paragraph_format.space_after = Pt(0)
-    r2 = p2.add_run("TEAM ID: SVVV-CSE-2026-MP-14")
+    r2 = p2.add_run("")
     r2.bold = True
     r2.font.name = "Times New Roman"
     r2.font.size = Pt(7.6)
@@ -2038,8 +2029,7 @@ def generate_docx_dossier():
 
         m_p2 = m_cell.add_paragraph()
         m_p2.paragraph_format.space_after = Pt(1.5)
-        r = m_p2.add_run("Team ID: "); r.bold = True
-        r_id = m_p2.add_run("SVVV-CSE-2026-MP-14"); r_id.bold = True
+        pass
         r_gap = m_p2.add_run("    |    ")
         r_dt = m_p2.add_run("Date Range: "); r_dt.bold = True
         m_p2.add_run(d_range)

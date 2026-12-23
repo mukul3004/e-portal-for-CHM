@@ -140,7 +140,7 @@ md_lines = [
     "### Matching Official University Syllabus & Template (Pages 32–33 of BTCS706N)",
     "",
     "**Project Title:** Development of e-Portal for Facilitating Case Management Hearing of Various Types of Cases (Order XV-A CPC)  ",
-    "**Team ID:** `SVVV-CSE-2026-MP-14`  ",
+    "",
     "**Project Guide:** Prof. Shweta Pandey | **Department:** Computer Science & Engineering, SVIIT, SVVV  ",
     "**Team Members:**",
     "1. Mukul Bhamgare (`23100BTCSAII14297`) — *Lead Architect / Backend & Scheduling Engine*",
@@ -157,7 +157,7 @@ for r in SPRINT_REPORTS:
         f"## Weekly Progress Report: Sprint {r['sprint_num']} of 6",
         "",
         f"**Project Title:** Development of e-Portal for Facilitating Case Management Hearing of Various Types of Cases (Order XV-A CPC)  ",
-        f"**Team ID:** SVVV-CSE-2026-MP-14  ",
+        f"",
         f"**Date Range:** {r['dates']}  ",
         "",
         "### 1. Executive Summary",
@@ -456,10 +456,6 @@ for r in SPRINT_REPORTS:
       <div class="meta-row">
         <span class="meta-label">Project Title:</span>
         <span class="meta-val">Development of e-Portal for Facilitating Case Management Hearing of Various Types of Cases (Order XV-A CPC)</span>
-      </div>
-      <div class="meta-row">
-        <span class="meta-label">Team ID:</span>
-        <span class="meta-val"><strong>SVVV-CSE-2026-MP-14</strong></span>
       </div>
       <div class="meta-row">
         <span class="meta-label">Date Range:</span>

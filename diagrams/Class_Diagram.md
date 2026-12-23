@@ -1,7 +1,6 @@
 # Domain Class Diagram: e-Portal for Case Management Hearing (Order XV-A CPC)
 
 **Academic Framework:** Major Project (BTCS706N)  
-**Team ID:** SVVV-CSE-2026-MP-14  
 **Project Guide:** Prof. Shweta Pandey  
 
 ---

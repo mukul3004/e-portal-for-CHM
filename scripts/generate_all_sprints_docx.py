@@ -266,7 +266,6 @@ for idx, r in enumerate(SPRINT_REPORTS):
         p.add_run(val)
 
     add_meta("Project Title:", "Development of e-Portal for Facilitating Case Management Hearing of Various Types of Cases (Order XV-A CPC)")
-    add_meta("Team ID:", "SVVV-CSE-2026-MP-14")
     add_meta("Date:", r["dates"])
 
     def add_sec(title):
